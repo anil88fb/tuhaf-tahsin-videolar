@@ -1,0 +1,20 @@
+{"voice": "work/voice.wav",
+ "music": {"style": "happy", "bpm": 118, "start": 0, "stop": 37.0, "sting": true, "level_db": -15},
+ "sfx": [
+  {"t": 0.1, "kind": "whoosh"},
+  {"t": 3.8, "kind": "ding"},
+  {"t": 6.2, "kind": "magic"},
+  {"t": 7.3, "kind": "pop"},
+  {"t": 10.0, "kind": "footsteps", "gain_db": -6},
+  {"t": 14.9, "kind": "paper", "gain_db": -4},
+  {"t": 15.4, "kind": "success", "gain_db": -4},
+  {"t": 17.5, "kind": "bell", "gain_db": -6},
+  {"t": 21.5, "kind": "buzz", "gain_db": -4},
+  {"t": 23.4, "kind": "stamp", "gain_db": -3},
+  {"t": 25.4, "kind": "paper", "gain_db": -3},
+  {"t": 26.7, "kind": "boing", "gain_db": -4},
+  {"t": 29.0, "kind": "click", "gain_db": -4},
+  {"t": 30.8, "kind": "boing", "gain_db": -3},
+  {"t": 31.8, "kind": "riser", "gain_db": -8},
+  {"t": 37.3, "kind": "ding", "gain_db": -4}
+ ]}
