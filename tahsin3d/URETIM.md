@@ -4,6 +4,12 @@
 Karakterin görünüşü sabittir: `referans/tahsin-3d-referans.png` (turuncu zikzak saç, yuvarlak gözlük, krem gömlek + yeşil V şerit, yeşil şort, ince koyu bacaklar).
 Görünüşü (renk, saç, gözlük, oran) değiştirme; motor bunu zaten referansa göre kurar.
 
+> **2026-11-29 kullanıcı kararı — v3 görünüm (kil DEĞİL):** Karakterler `motor_v3.py` ile kurulur (animasyon filmi tarzı:
+> yumuşak tutamlı alev saç, yuvarlak ince gözlük, yeşil gözler, çiller, lacivert-beyaz çizgili kazak, koyu kot, kahverengi ayakkabı).
+> Bölüm betiğinde `from motor import *` satırından sonra `from motor_v3 import karakter` ekle; arayüz aynı (poz, ifade, konus...).
+> Mekânlar dolu olmalı (duvar kağıdı/lambri, mobilya, tabela, dükkân tenteleri, araba, ağaç, figür...). Örnek: `bolumler/08-sonsuz-pil.py`.
+> Yazılar ve altyazı 2D ASS katmanında (`bolumler/08-altyazi.py`), bitir.py'den sonra `ffmpeg -vf ass=...` ile basılır.
+
 ## Dosyalar
 | Dosya | Görevi |
 |---|---|
