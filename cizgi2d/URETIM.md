@@ -8,7 +8,7 @@ nuxtjs reposundaki `cizgi-short` kitiyle üretilir (branch `claude/sharp-wozniak
 
 ## Adımlar ($S = nuxtjs/.claude/skills, $P = proje)
 1. `python3 $S/cizgi-short/kit/tools/new_project.py $P` ; `cp $S/ya-olsaydi/tahsin.js $S/ya-olsaydi/kadraj.js $P/`
-2. Ses: `work/voice.wav` (Speko Cosmo). `script.txt` = okunan metnin aynısı.
+2. Ses: `work/voice.wav` (Speko Soniox **Nina**: `voice "Nina"`, sağlayıcı `soniox`; kullanıcı seçimi 2026-11-30. Nina hata verirse yedek Cosmo/xai). `script.txt` = okunan metnin aynısı.
 3. `python3 tools/timing.py .` → cümle parçaları (kare aralıkları) = çekim iskeleti. 30 fps.
 4. `story.js` yaz: SHOTS listesi + `shotAt`, `shot()/dof_()` kadrajları, 2-3 mekân (x=0, ±200),
    kare 0'da başlık kartı (overlay), isim kartı, "Gerçekte" kartı, son soru kartı, 2-4 sn'de bir kesme.
