@@ -1,8 +1,8 @@
 # Tuhaf Tahsin · yayın durumu
 
-Sıradaki bölüm: Yatak nasıl toplanır? (Doğrusu / Tahsin'cesi; 2026-12-21 bölümünde duyuruldu, 2026-12-22 16:00'da yapılacak)
+Sıradaki bölüm: yeni yatay hikâye (2026-12-22 16:00 slotu bölüm 30 "Misafir Geliyor!" ile dolu; sonraki üretim 2026-12-23 16:00 için). "Yatak nasıl toplanır?" Short'u iptal.
 
-FORMAT (kullanıcı kararı 2026-12-17): yalnızca "Doğrusu / Tahsin'cesi". "Ya … olsaydı?" üretimi durduruldu; örnek kaynaklar cizgi2d/25-bavul-hazirlama/.
+FORMAT (kullanıcı kararı 2026-12-21): Shorts üretimi durduruldu. Bir süre her gün 16:00'da yatay (16:9), yaklaşık 3 dakikalık, komik Tahsin günlük hayat hikâyesi; anlatıcı ElevenLabs "Jason". Örnek kaynaklar cizgi2d/30-misafir-geliyor/ (OKU.md).
 
 Konu listesi: anil88fb/nuxtjs, branch `claude/sharp-wozniak-y9zz7b`, `.claude/skills/ya-olsaydi/konular.md`.
 Otomasyon her bölümden sonra buraya bir satır ekler. "Kullanılan konu no" sütunundaki numaralar tekrar seçilmez.
@@ -63,3 +63,4 @@ Otomasyon her bölümden sonra buraya bir satır ekler. "Kullanılan konu no" s�
 | [ ] | 43 | Ya kuşlar sabah ezanıyla şarkı söylemeseydi? | Sessiz sabah | köy, sahil | (arama: kuşlar şafakta neden öter) |
 | 2026-12-20 | 16:00 | Doğrusu/Tahsin'cesi: sofra kurma | Sofra Nasıl Kurulur? 🍽️😅 Tahsin'cesi #Shorts | bolumler/28-sofra-kurma.mp4 | planlandı: https://app.metricool.com/planner/calendar?blogId=8286087&openWithPostUuid=3748416640121651408 | otomatik; 2D çöp adam (cizgi-short); kaynaklar cizgi2d/28-sofra-kurma/; ses Speko/Soniox Nina (44,5 sn ham → duraklar 0,2 sn'ye kısaltıldı, 37,3 sn; 79 kelime); doğrusu: çatal solda, kaşık/bıçak sağda, bardak sağ üstte, peçete çatalın yanında, tabak kenardan ~2,5 cm içeride (UNL Extension); Tahsin'cesi: kirişe saplı çatallar + iplerde kaşıklar, bardak kulesi, peçete bayrakları, uzayan masa (tehlikeli bir şey yok); YARIN kartı: Market alışverişi nasıl yapılır?; müzik ruhu komik (muzik.py, tohum 28, tuba-fagot/ksilofon/tahta blok); kare_qa: siyah/donma yok, sıçramalar yalnızca planlı kesmeler; render 32 dk (1,69 sn/kare, CPU); 7 günden eski mp4 yok; TikTok yok |
 | 2026-12-21 | 16:00 | Doğrusu/Tahsin'cesi: market alışverişi | Market Alışverişi Nasıl Yapılır? 🛒😅 Tahsin'cesi #Shorts | bolumler/29-market-alisverisi.mp4 | planlandı: https://app.metricool.com/planner/calendar?blogId=8286087&openWithPostUuid=147705232068660845 | otomatik; 2D çöp adam (cizgi-short); kaynaklar cizgi2d/29-market-alisverisi/; ses Speko/Soniox Nina (41,6 sn ham → duraklar 0,2 sn'ye kısaltıldı, 34,2 sn, video 35 sn; 74 kelime); doğrusu: liste yap, tok git, son tüketim tarihine bak, soğukları en son al; müzik ruhu pop (tohum 29); render ~37 dk; Speko bakiye 1,29 $; Metricool Aralık 18/20 (kalan 2); 7 günden eski 21 mp4 silindi; TikTok yok |
+| 2026-12-22 | 16:00 | Yatay hikâye: misafir geliyor | Misafir Geliyor! 🚪🍉 Tahsin'in Dolabı Patladı | bolumler/30-misafir-geliyor.mp4 | planlandı: https://app.metricool.com/planner/calendar?blogId=8286087&openWithPostUuid=-1394089291060199235 | 2026-12-21'de elle üretildi; 16:9, 1920x1080, 179,6 sn; ses ElevenLabs Jason; müzik komik (tohum 101); render ~2 sa |
