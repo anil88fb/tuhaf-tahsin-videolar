@@ -1,0 +1,1 @@
+{"voice": "work/ses.wav", "sfx": [{"t": 0.1, "kind": "ding", "gain_db": -8}, {"t": 5.5, "kind": "pop", "gain_db": -9}, {"t": 12.2, "kind": "whoosh", "gain_db": -8}, {"t": 18.4, "kind": "whoosh", "gain_db": -10}, {"t": 20.0, "kind": "thud", "gain_db": -8}, {"t": 21.0, "kind": "ding", "gain_db": -9}]}
