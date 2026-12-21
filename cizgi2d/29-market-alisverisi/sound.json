@@ -1,0 +1,215 @@
+{
+ "voice": "work/voice.wav",
+ "sfx": [
+  {
+   "t": 0.1,
+   "kind": "whoosh",
+   "gain_db": -6
+  },
+  {
+   "t": 1.9,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 2.83,
+   "kind": "pop",
+   "gain_db": -10
+  },
+  {
+   "t": 3.27,
+   "kind": "pop",
+   "gain_db": -10
+  },
+  {
+   "t": 3.7,
+   "kind": "pop",
+   "gain_db": -10
+  },
+  {
+   "t": 4.13,
+   "kind": "pop",
+   "gain_db": -10
+  },
+  {
+   "t": 4.5,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 4.93,
+   "kind": "swish",
+   "gain_db": -8
+  },
+  {
+   "t": 5.4,
+   "kind": "zip",
+   "gain_db": -9
+  },
+  {
+   "t": 6.6,
+   "kind": "zip",
+   "gain_db": -9
+  },
+  {
+   "t": 7.0,
+   "kind": "boing",
+   "gain_db": -10
+  },
+  {
+   "t": 7.87,
+   "kind": "swish",
+   "gain_db": -8
+  },
+  {
+   "t": 9.2,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 10.13,
+   "kind": "swish",
+   "gain_db": -8
+  },
+  {
+   "t": 10.73,
+   "kind": "thud",
+   "gain_db": -9
+  },
+  {
+   "t": 11.87,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 12.67,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 13.33,
+   "kind": "swish",
+   "gain_db": -8
+  },
+  {
+   "t": 14.07,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 14.87,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 15.77,
+   "kind": "swish",
+   "gain_db": -8
+  },
+  {
+   "t": 16.77,
+   "kind": "tick",
+   "gain_db": -6
+  },
+  {
+   "t": 17.5,
+   "kind": "tick",
+   "gain_db": -6
+  },
+  {
+   "t": 18.23,
+   "kind": "tick",
+   "gain_db": -6
+  },
+  {
+   "t": 18.67,
+   "kind": "boing",
+   "gain_db": -11
+  },
+  {
+   "t": 19.4,
+   "kind": "swish",
+   "gain_db": -8
+  },
+  {
+   "t": 20.2,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 20.5,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 20.8,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 21.27,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 21.73,
+   "kind": "swish",
+   "gain_db": -8
+  },
+  {
+   "t": 22.27,
+   "kind": "thud",
+   "gain_db": -10
+  },
+  {
+   "t": 23.0,
+   "kind": "thud",
+   "gain_db": -10
+  },
+  {
+   "t": 23.8,
+   "kind": "impact",
+   "gain_db": -10
+  },
+  {
+   "t": 24.73,
+   "kind": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t": 25.43,
+   "kind": "thud",
+   "gain_db": -11
+  },
+  {
+   "t": 26.93,
+   "kind": "sting",
+   "gain_db": -9
+  },
+  {
+   "t": 28.27,
+   "kind": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t": 29.27,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 30.17,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 30.93,
+   "kind": "whoosh",
+   "gain_db": -10
+  },
+  {
+   "t": 31.5,
+   "kind": "ding",
+   "gain_db": -9
+  }
+ ]
+}
