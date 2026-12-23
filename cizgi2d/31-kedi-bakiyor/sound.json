@@ -1,0 +1,208 @@
+{
+ "voice": "work/voice.mp3",
+ "music": {
+  "style": "happy",
+  "bpm": 110,
+  "start": 0,
+  "stop": 173.4,
+  "sting": false,
+  "level_db": -17
+ },
+ "sfx": [
+  {
+   "t": 0.15,
+   "kind": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 22.85,
+   "kind": "door",
+   "gain_db": -7
+  },
+  {
+   "t": 37.95,
+   "kind": "door",
+   "gain_db": -8
+  },
+  {
+   "t": 44.8,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 45.9,
+   "kind": "thud",
+   "gain_db": -9
+  },
+  {
+   "t": 55.4,
+   "kind": "sting",
+   "gain_db": -10
+  },
+  {
+   "t": 60.0,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 62.2,
+   "kind": "zip",
+   "gain_db": -10
+  },
+  {
+   "t": 65.8,
+   "kind": "zip",
+   "gain_db": -10
+  },
+  {
+   "t": 68.5,
+   "kind": "boing",
+   "gain_db": -8
+  },
+  {
+   "t": 74.8,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 75.5,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 76.2,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 78.1,
+   "kind": "boing",
+   "gain_db": -8
+  },
+  {
+   "t": 79.3,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 81.7,
+   "kind": "footsteps",
+   "gain_db": -10
+  },
+  {
+   "t": 87.95,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 97.1,
+   "kind": "boing",
+   "gain_db": -8
+  },
+  {
+   "t": 98.25,
+   "kind": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 98.4,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 98.55,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 102.8,
+   "kind": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t": 106.3,
+   "kind": "thud",
+   "gain_db": -9
+  },
+  {
+   "t": 108.8,
+   "kind": "bell",
+   "gain_db": -9
+  },
+  {
+   "t": 113.4,
+   "kind": "drumroll",
+   "gain_db": -12
+  },
+  {
+   "t": 114.9,
+   "kind": "click",
+   "gain_db": -6
+  },
+  {
+   "t": 116.0,
+   "kind": "whoosh",
+   "gain_db": -8
+  },
+  {
+   "t": 119.6,
+   "kind": "thud",
+   "gain_db": -9
+  },
+  {
+   "t": 120.6,
+   "kind": "success",
+   "gain_db": -9
+  },
+  {
+   "t": 122.35,
+   "kind": "door",
+   "gain_db": -7
+  },
+  {
+   "t": 127.9,
+   "kind": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 134.5,
+   "kind": "sting",
+   "gain_db": -9
+  },
+  {
+   "t": 144.7,
+   "kind": "tick",
+   "gain_db": -9
+  },
+  {
+   "t": 148.0,
+   "kind": "boing",
+   "gain_db": -8
+  },
+  {
+   "t": 150.8,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 154.3,
+   "kind": "bell",
+   "gain_db": -9
+  },
+  {
+   "t": 157.0,
+   "kind": "magic",
+   "gain_db": -10
+  },
+  {
+   "t": 168.8,
+   "kind": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 172.5,
+   "kind": "success",
+   "gain_db": -10
+  }
+ ]
+}
