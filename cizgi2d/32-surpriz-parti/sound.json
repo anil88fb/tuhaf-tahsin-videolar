@@ -1,0 +1,178 @@
+{
+ "voice": "work/voice.mp3",
+ "music": {
+  "style": "happy",
+  "bpm": 110,
+  "start": 0,
+  "stop": 176.8,
+  "sting": false,
+  "level_db": -17
+ },
+ "sfx": [
+  {
+   "t": 0.15,
+   "kind": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 7.4,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 9.9,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 12.2,
+   "kind": "sting",
+   "gain_db": -10
+  },
+  {
+   "t": 27.6,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 31.4,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 40.8,
+   "kind": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 43.5,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 56.9,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 62.4,
+   "kind": "boing",
+   "gain_db": -8
+  },
+  {
+   "t": 66.4,
+   "kind": "sting",
+   "gain_db": -9
+  },
+  {
+   "t": 74.7,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 79.9,
+   "kind": "boing",
+   "gain_db": -9
+  },
+  {
+   "t": 91.5,
+   "kind": "pop",
+   "gain_db": -8
+  },
+  {
+   "t": 94.7,
+   "kind": "boing",
+   "gain_db": -8
+  },
+  {
+   "t": 95.9,
+   "kind": "thud",
+   "gain_db": -8
+  },
+  {
+   "t": 98.4,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 109,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 111.8,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 114.6,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 117.2,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 124.9,
+   "kind": "ding",
+   "gain_db": -8
+  },
+  {
+   "t": 133.7,
+   "kind": "door",
+   "gain_db": -8
+  },
+  {
+   "t": 134.2,
+   "kind": "sting",
+   "gain_db": -9
+  },
+  {
+   "t": 135.6,
+   "kind": "pop",
+   "gain_db": -9
+  },
+  {
+   "t": 138.2,
+   "kind": "thud",
+   "gain_db": -6
+  },
+  {
+   "t": 141.4,
+   "kind": "whoosh",
+   "gain_db": -9
+  },
+  {
+   "t": 142.9,
+   "kind": "thud",
+   "gain_db": -8
+  },
+  {
+   "t": 146.4,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 154.1,
+   "kind": "door",
+   "gain_db": -8
+  },
+  {
+   "t": 157.8,
+   "kind": "ding",
+   "gain_db": -8
+  },
+  {
+   "t": 162,
+   "kind": "ding",
+   "gain_db": -9
+  },
+  {
+   "t": 169.4,
+   "kind": "pop",
+   "gain_db": -9
+  }
+ ]
+}
