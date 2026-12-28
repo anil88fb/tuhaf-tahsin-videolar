@@ -1,6 +1,6 @@
 # Tuhaf Tahsin · yayın durumu
 
-Sıradaki bölüm: 2026-12-29 Salı Short (9:16), "Dünya 24 Saat Dursaydı Ne Olurdu?" filminden tek an, yeni motorla (tahsin-motor/). Sıradaki uzun: 2027-01-03 Pazar "Türkiye'de 30 Gün İnternet Olmasaydı?".
+Sıradaki bölüm: 2026-12-31 Perşembe Short ("Dünya 24 Saat Dursaydı" filminden başka bir an). 2026-12-29 Salı Short'u HAZIR ve ayrıca planlanıyor, TEKRAR ÜRETME. Sıradaki uzun: 2027-01-03 Pazar "Türkiye'de 30 Gün İnternet Olmasaydı?". Dikey Short örneği: filmler/35-dunya-1-saniye/.
 
 FORMAT (kullanıcı kararı 2026-12-27): haftada 1 uzun (pazar) + 3 Short (salı, perşembe, cumartesi), 16:00. STİL (kullanıcı kararı 2026-12-28): TEK görünüm tahsin-motor/ (OKU.md); başka stil ya da başka araçtan görüntü yok; Tahsin'in yüzü görünür; uzun video 4,5-6 dk. Anlatıcı ElevenLabs "Jason".
 
@@ -71,3 +71,4 @@ Otomasyon her bölümden sonra buraya bir satır ekler. "Kullanılan konu no" s�
 | 2026-12-26 | 2026-12-27 11:06 (yükleme) | Yatay hikâye: Tahsin kardan adam yapıyor | Tahsin Kardan Adam Yapıyor! ⛄🥕 Burnunda Havuç | bolumler/34-kardan-adam.mp4 | YouTube (Composio, kanal UC5BffrS1Ug88Pzo4_MTBsxg) videoId S1MCzRi0plk, public; 26 Aralık'ta Metricool 20/20 ve Composio 429 kotası yüzünden yüklenemedi, kullanıcı isteğiyle 27 Aralık 11:06'da yüklendi | 16:9 1920x1080, 174,2 sn, 69 MB; ses ElevenLabs Jason (173,1 sn, 1231 kredi); müzik caz (tohum 34); render ~38 dk (2 süreç); kaynaklar cizgi2d/34-kardan-adam/; YARIN kartı: Tahsin Hediye Paketliyor!; kare_qa temiz; TikTok yok |
 | 2026-12-27 | 11:00 (16:00 slotu yerine kullanıcı isteğiyle hemen) | Yatay hikâye: Tahsin kardan adam yapıyor | Tahsin Kardan Adam Yapıyor! ⛄🥕 Burnunda Havuç | bolumler/34-kardan-adam.mp4 | YouTube (Composio, kanal UC5BffrS1Ug88Pzo4_MTBsxg) videoId TawPv7pnvZY, doğrudan public yüklendi (Metricool Aralık 20/20 dolu; 429 kota 11:00 TRT sonrası açıldı) | dünkü hazır video; 174,2 sn; YARIN kartı: Tahsin Hediye Paketliyor!; TikTok yok |
 | 2026-12-28 | 16:00 | Uzun: Dünya 24 Saat Dursaydı | Dünya 24 Saat Dursaydı Ne Olurdu? 🌍 | dal yayin-dunya-durdu (p/v.00+v.01) | elle üretildi, 16:00 için YouTube'a (Composio) planlanıyor; bağlantı eklenecek | 16:9 1080p, 279,7 sn; tahsin-motor/ ile ilk film; TEKRAR ÜRETME |
+| 2026-12-29 | 16:00 | Short: Ya dünya 1 saniye dursaydı | Ya Dünya 1 Saniye Dursaydı? 🌍 #Shorts | dal yayin-dunya-durdu (p/short1.mp4) | elle üretildi, 16:00 için YouTube'a (Composio) planlanıyor | 9:16, 42,8 sn; tahsin-motor/ dikey; TEKRAR ÜRETME |
