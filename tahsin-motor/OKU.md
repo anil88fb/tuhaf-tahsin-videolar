@@ -21,5 +21,10 @@ Kısa bir çekim modülü yaz (cekim.py yapısında: TL, SN, CAP, TOT, Q, capfix
 `OLCEK=2 python3 dikey.py <modul> kare 0.0 1.0 2.0` → bak; `OLCEK=2 python3 dikey.py <modul> render` (2 süreç) → pard/.
 Dikeyde sahnenin yalnız ~405 birim genişliği görünür: kişiyi ve nesneyi `KAD={'cekim_adi':(merkez_x, zoom)}` ile ortala, geniş yazı/şema kullanma (yazıları 380 birimden dar tut). Altyazıyı dikey.py koyar.
 
+## Son kodlama (ZORUNLU, yayından önce)
+28 Aralık'ta parçalar doğrudan birleştirilen dosyalar YouTube'da "Video işlenemedi" verdi (Composio yüklemesi); aynı film aşağıdaki ayarlarla yeniden kodlanıp Studio'dan yüklenince işlendi. Neden kesin değil (biçim ya da Composio), ama yayın dosyasını hep böyle kodla:
+`ffmpeg -i film.mp4 -vf scale=in_color_matrix=bt601:out_color_matrix=bt709:in_range=tv:out_range=tv,setsar=1,format=yuv420p -c:v libx264 -preset veryfast -profile:v high -bf 2 -g 48 -flags +cgop -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -video_track_timescale 24000 -c:a aac -b:a 256k -ar 48000 -ac 2 -movflags +faststart -map_metadata -1 -shortest -crf 21 yayin.mp4`
+Yükledikten 3-5 dk sonra videonun işlendiğini kontrol et; işlenmediyse art arda yükleme, bildir.
+
 ## Kurallar
 Tek görünüm: başka araçtan görüntü karıştırma. Tahsin'in yüzü görünür. Her filmde mekân, ışık, olay ve şaka yeni olsun; aynı çekimleri tekrar kullanma.
