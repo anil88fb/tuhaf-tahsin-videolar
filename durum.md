@@ -1,8 +1,22 @@
 # Tuhaf Tahsin · yayın durumu
 
-Sıradaki bölüm: 2026-12-31 Perşembe Short ("Dünya 24 Saat Dursaydı" filminden başka bir an). 2026-12-29 Salı Short'u HAZIR ve ayrıca planlanıyor, TEKRAR ÜRETME. Sıradaki uzun: 2027-01-03 Pazar "Türkiye'de 30 Gün İnternet Olmasaydı?". Dikey Short örneği: filmler/35-dunya-1-saniye/.
+Sıradaki bölüm: 2027-01-02 Cumartesi Short ("Ya Dünya Ters Yöne Dönseydi?"). 2026-12-31 Perşembe Short'u PLANLANDI, TEKRAR ÜRETME. Sıradaki uzun: 2027-01-03 Pazar "Türkiye'de 30 Gün İnternet Olmasaydı?".
 
-FORMAT (kullanıcı kararı 2026-12-27): haftada 1 uzun (pazar) + 3 Short (salı, perşembe, cumartesi), 16:00. STİL (kullanıcı kararı 2026-12-28): TEK görünüm tahsin-motor/ (OKU.md); başka stil ya da başka araçtan görüntü yok; Tahsin'in yüzü görünür; uzun video 4,5-6 dk. Anlatıcı ElevenLabs "Jason".
+FORMAT (kullanıcı kararı 2026-12-27): haftada 1 uzun (pazar) + 3 Short (salı, perşembe, cumartesi), 16:00. STİL (kullanıcı kararı 2026-12-29): TEK görünüm canva-motor/ (OKU.md): görüntüler Canva çizgi film, ses ElevenLabs "Jason", altyazılı; açıklamalı giriş ve bağlanan son. tahsin-motor/ ve eski stiller kullanılmaz.
+
+PLAN (Ocak 2027)
+| Tarih | Tür | Konu |
+|---|---|---|
+| 2 Oca Cmt | Short | Ya Dünya Ters Yöne Dönseydi? |
+| 3 Oca Paz | Uzun | Türkiye'de 30 Gün İnternet Olmasaydı? |
+| 5 Oca Sal | Short | Ya İnternet Sadece 1 Saat Kesilseydi? |
+| 7 Oca Per | Short | Ya Bütün Mesajlar 1 Gün Geç Gelseydi? |
+| 9 Oca Cmt | Short | Ya Haritalar Herkesi Yanlış Yere Götürseydi? |
+| 10 Oca Paz | Uzun | Marmara Denizi Bir Gecede Kurusaydı? |
+| 12 Oca Sal | Short | Ya Boğaz'ı Yürüyerek Geçebilseydin? |
+| 14 Oca Per | Short | Ya Martılar Denizsiz Kalsaydı? |
+| 16 Oca Cmt | Short | Ya Deniz Bir Anda Geri Gelseydi? |
+| 17 Oca Paz | Uzun | Güneş 7 Gün Doğmasaydı? |
 
 Konu listesi: anil88fb/nuxtjs, branch `claude/sharp-wozniak-y9zz7b`, `.claude/skills/ya-olsaydi/konular.md`.
 Otomasyon her bölümden sonra buraya bir satır ekler. "Kullanılan konu no" sütunundaki numaralar tekrar seçilmez.
@@ -72,3 +86,4 @@ Otomasyon her bölümden sonra buraya bir satır ekler. "Kullanılan konu no" s�
 | 2026-12-27 | 11:00 (16:00 slotu yerine kullanıcı isteğiyle hemen) | Yatay hikâye: Tahsin kardan adam yapıyor | Tahsin Kardan Adam Yapıyor! ⛄🥕 Burnunda Havuç | bolumler/34-kardan-adam.mp4 | YouTube (Composio, kanal UC5BffrS1Ug88Pzo4_MTBsxg) videoId TawPv7pnvZY, doğrudan public yüklendi (Metricool Aralık 20/20 dolu; 429 kota 11:00 TRT sonrası açıldı) | dünkü hazır video; 174,2 sn; YARIN kartı: Tahsin Hediye Paketliyor!; TikTok yok |
 | 2026-12-28 | 16:17 | Uzun: Dünya 24 Saat Dursaydı | Dünya 24 Saat Dursaydı Ne Olurdu? 🌍 | dal yayin-dunya-durdu (p/u.00-02) | YAYINDA: https://youtu.be/FLjAUX8n35w (kullanıcının Chrome'unda Studio'dan). Composio ile 2 deneme "Video işlenemedi" verdi (bkz. tahsin-motor/OKU.md, Son kodlama) | 16:9 1080p, 279,7 sn; tahsin-motor/ ile ilk film; TEKRAR ÜRETME |
 | 2026-12-29 | 16:00 | Short: Ya dünya 1 saniye dursaydı | Ya Dünya 1 Saniye Dursaydı? 🌍 #Shorts | dal yayin-dunya-durdu (p/short2.mp4) | PLANLANDI (Studio): https://youtube.com/shorts/79on4EM05CQ | 9:16, 42,8 sn; tahsin-motor/ dikey; TEKRAR ÜRETME |
+| 2026-12-31 | 16:00 | Short: Ya gün batımı 24 saat sürseydi | Ya Gün Batımı 24 Saat Sürseydi? 🌅 #Shorts | Metricool kopyası (depoda yok) | planlandı: https://app.metricool.com/planner/calendar?blogId=8286087&openWithPostUuid=7414116151059959672 | 9:16, 60 sn; canva-motor/ ile ilk video; uzun video bağlantısı açıklamada; TEKRAR ÜRETME |
