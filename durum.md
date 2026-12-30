@@ -1,20 +1,25 @@
 # Tuhaf Tahsin · yayın durumu
 
-Sıradaki bölüm: 2027-01-02 Cumartesi Short ("Ya Dünya Ters Yöne Dönseydi?"). 2026-12-31 Perşembe Short'u PLANLANDI, TEKRAR ÜRETME. Sıradaki uzun: 2027-01-03 Pazar "Türkiye'de 30 Gün İnternet Olmasaydı?".
+Sıradaki bölüm: 2027-01-01 Cuma Short ("Ya Dünya 2 Kat Hızlı Dönseydi?"). 2026-12-31 Perşembe Short'u ("Ya Dünya Ters Yöne Dönseydi?") sohbette yapıldı, TEKRAR ÜRETME. Sıradaki uzun: 2027-01-03 Pazar "Türkiye'de 30 Gün İnternet Olmasaydı?".
 
-FORMAT (kullanıcı kararı 2026-12-27): haftada 1 uzun (pazar) + 3 Short (salı, perşembe, cumartesi), 16:00. STİL (kullanıcı kararı 2026-12-29): TEK görünüm canva-motor/ (OKU.md): görüntüler Canva çizgi film, ses ElevenLabs "Jason", altyazılı; açıklamalı giriş ve bağlanan son. tahsin-motor/ ve eski stiller kullanılmaz.
+FORMAT (kullanıcı kararı 2026-12-30): haftada 5 Short (salı, çarşamba, perşembe, cuma, cumartesi) + 1 uzun (pazar), 16:00; pazartesi yayın yok. STİL (kullanıcı kararı 2026-12-29): TEK görünüm canva-motor/ (OKU.md): görüntüler Canva çizgi film, ses ElevenLabs "Jason", altyazılı; açıklamalı giriş ve bağlanan son. tahsin-motor/ ve eski stiller kullanılmaz.
 
 PLAN (Ocak 2027)
 | Tarih | Tür | Konu |
 |---|---|---|
-| 2 Oca Cmt | Short | Ya Dünya Ters Yöne Dönseydi? |
+| 1 Oca Cum | Short | Ya Dünya 2 Kat Hızlı Dönseydi? |
+| 2 Oca Cmt | Short | Ya Ay Bir Gecede Kaybolsaydı? |
 | 3 Oca Paz | Uzun | Türkiye'de 30 Gün İnternet Olmasaydı? |
 | 5 Oca Sal | Short | Ya İnternet Sadece 1 Saat Kesilseydi? |
-| 7 Oca Per | Short | Ya Bütün Mesajlar 1 Gün Geç Gelseydi? |
-| 9 Oca Cmt | Short | Ya Haritalar Herkesi Yanlış Yere Götürseydi? |
+| 6 Oca Çar | Short | Ya Bütün Mesajlar 1 Gün Geç Gelseydi? |
+| 7 Oca Per | Short | Ya Haritalar Herkesi Yanlış Yere Götürseydi? |
+| 8 Oca Cum | Short | Ya Telefonlar Yine Kablolu Olsaydı? |
+| 9 Oca Cmt | Short | Ya Herkes Aynı Anda İnternete Girseydi? |
 | 10 Oca Paz | Uzun | Marmara Denizi Bir Gecede Kurusaydı? |
 | 12 Oca Sal | Short | Ya Boğaz'ı Yürüyerek Geçebilseydin? |
+| 13 Oca Çar | Short | Ya Vapurlar Karada Kalsaydı? |
 | 14 Oca Per | Short | Ya Martılar Denizsiz Kalsaydı? |
+| 15 Oca Cum | Short | Ya Denizin Dibinden Kayıp Eşyalar Çıksaydı? |
 | 16 Oca Cmt | Short | Ya Deniz Bir Anda Geri Gelseydi? |
 | 17 Oca Paz | Uzun | Güneş 7 Gün Doğmasaydı? |
 
@@ -86,4 +91,4 @@ Otomasyon her bölümden sonra buraya bir satır ekler. "Kullanılan konu no" s�
 | 2026-12-27 | 11:00 (16:00 slotu yerine kullanıcı isteğiyle hemen) | Yatay hikâye: Tahsin kardan adam yapıyor | Tahsin Kardan Adam Yapıyor! ⛄🥕 Burnunda Havuç | bolumler/34-kardan-adam.mp4 | YouTube (Composio, kanal UC5BffrS1Ug88Pzo4_MTBsxg) videoId TawPv7pnvZY, doğrudan public yüklendi (Metricool Aralık 20/20 dolu; 429 kota 11:00 TRT sonrası açıldı) | dünkü hazır video; 174,2 sn; YARIN kartı: Tahsin Hediye Paketliyor!; TikTok yok |
 | 2026-12-28 | 16:17 | Uzun: Dünya 24 Saat Dursaydı | Dünya 24 Saat Dursaydı Ne Olurdu? 🌍 | dal yayin-dunya-durdu (p/u.00-02) | YAYINDA: https://youtu.be/FLjAUX8n35w (kullanıcının Chrome'unda Studio'dan). Composio ile 2 deneme "Video işlenemedi" verdi (bkz. tahsin-motor/OKU.md, Son kodlama) | 16:9 1080p, 279,7 sn; tahsin-motor/ ile ilk film; TEKRAR ÜRETME |
 | 2026-12-29 | 16:00 | Short: Ya dünya 1 saniye dursaydı | Ya Dünya 1 Saniye Dursaydı? 🌍 #Shorts | dal yayin-dunya-durdu (p/short2.mp4) | PLANLANDI (Studio): https://youtube.com/shorts/79on4EM05CQ | 9:16, 42,8 sn; tahsin-motor/ dikey; TEKRAR ÜRETME |
-| 2026-12-31 | 16:00 | Short: Ya gün batımı 24 saat sürseydi | Ya Gün Batımı 24 Saat Sürseydi? 🌅 #Shorts | Metricool kopyası (depoda yok) | planlandı: https://app.metricool.com/planner/calendar?blogId=8286087&openWithPostUuid=7414116151059959672 | 9:16, 60 sn; canva-motor/ ile ilk video; uzun video bağlantısı açıklamada; TEKRAR ÜRETME |
+| 2026-12-30 | 17:15 | Short: Ya gün batımı 24 saat sürseydi | Ya Gün Batımı 24 Saat Sürseydi? 🌅 #Shorts | Metricool kopyası (depoda yok) | planlandı: https://app.metricool.com/planner/calendar?blogId=8286087&openWithPostUuid=7414116151059959672 | 9:16, 60 sn; canva-motor/ ile ilk video; uzun video bağlantısı açıklamada; TEKRAR ÜRETME |
