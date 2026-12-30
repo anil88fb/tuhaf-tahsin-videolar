@@ -23,6 +23,8 @@ PLAN (Ocak 2027)
 | 16 Oca Cmt | Short | Ya Deniz Bir Anda Geri Gelseydi? |
 | 17 Oca Paz | Uzun | Güneş 7 Gün Doğmasaydı? |
 
+UYARI: Metricool createScheduledPost kota doluyken de "PENDING" döner, hata ancak yayın saatinde çıkar ("You have reached your Metricool account limit"). Ay içinde 20 gönderi dolduysa Metricool'a güvenme.
+
 Konu listesi: anil88fb/nuxtjs, branch `claude/sharp-wozniak-y9zz7b`, `.claude/skills/ya-olsaydi/konular.md`.
 Otomasyon her bölümden sonra buraya bir satır ekler. "Kullanılan konu no" sütunundaki numaralar tekrar seçilmez.
 
@@ -91,4 +93,5 @@ Otomasyon her bölümden sonra buraya bir satır ekler. "Kullanılan konu no" s�
 | 2026-12-27 | 11:00 (16:00 slotu yerine kullanıcı isteğiyle hemen) | Yatay hikâye: Tahsin kardan adam yapıyor | Tahsin Kardan Adam Yapıyor! ⛄🥕 Burnunda Havuç | bolumler/34-kardan-adam.mp4 | YouTube (Composio, kanal UC5BffrS1Ug88Pzo4_MTBsxg) videoId TawPv7pnvZY, doğrudan public yüklendi (Metricool Aralık 20/20 dolu; 429 kota 11:00 TRT sonrası açıldı) | dünkü hazır video; 174,2 sn; YARIN kartı: Tahsin Hediye Paketliyor!; TikTok yok |
 | 2026-12-28 | 16:17 | Uzun: Dünya 24 Saat Dursaydı | Dünya 24 Saat Dursaydı Ne Olurdu? 🌍 | dal yayin-dunya-durdu (p/u.00-02) | YAYINDA: https://youtu.be/FLjAUX8n35w (kullanıcının Chrome'unda Studio'dan). Composio ile 2 deneme "Video işlenemedi" verdi (bkz. tahsin-motor/OKU.md, Son kodlama) | 16:9 1080p, 279,7 sn; tahsin-motor/ ile ilk film; TEKRAR ÜRETME |
 | 2026-12-29 | 16:00 | Short: Ya dünya 1 saniye dursaydı | Ya Dünya 1 Saniye Dursaydı? 🌍 #Shorts | dal yayin-dunya-durdu (p/short2.mp4) | PLANLANDI (Studio): https://youtube.com/shorts/79on4EM05CQ | 9:16, 42,8 sn; tahsin-motor/ dikey; TEKRAR ÜRETME |
-| 2026-12-30 | 17:15 | Short: Ya gün batımı 24 saat sürseydi | Ya Gün Batımı 24 Saat Sürseydi? 🌅 #Shorts | Metricool kopyası (depoda yok) | planlandı: https://app.metricool.com/planner/calendar?blogId=8286087&openWithPostUuid=7414116151059959672 | 9:16, 60 sn; canva-motor/ ile ilk video; uzun video bağlantısı açıklamada; TEKRAR ÜRETME |
+| 2026-12-30 | bekliyor | Short: Ya gün batımı 24 saat sürseydi | Ya Gün Batımı 24 Saat Sürseydi? 🌅 #Shorts | vidIQ uploadId 196e9583-4f5d-47ef-b99d-b5657393547b | YAYINLANMADI: Metricool aralık kotası doldu (yayın anında hata verdi) | 9:16, 60 sn; canva-motor/; kanal vidIQ'ya bağlanınca yayınlanacak; TEKRAR ÜRETME |
+| 2026-12-31 | 16:00 | Short: Ya dünya ters yöne dönseydi | Ya Dünya Ters Yöne Dönseydi? 🌍 #Shorts | vidIQ kitaplığı "Ya Dunya Ters Yone Donseydi (son)" | HAZIR, henüz planlanmadı (aynı kota) | 9:16, 51 sn; filmler/37-ters-dunya/; kaynak: MPI-M retrograde model (esd 9/1191/2018), eos.org; TEKRAR ÜRETME |
