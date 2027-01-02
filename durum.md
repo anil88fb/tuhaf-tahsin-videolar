@@ -2,7 +2,7 @@
 
 Sıradaki bölüm: 2027-01-03 Pazar UZUN video "Türkiye'de 30 Gün İnternet Olmasaydı?" (16:9, 4-4,5 dk, canva-motor/OKU.md). 2026-12-31, 2027-01-01 ve 2027-01-02 Short'ları hazır ve planlı, bu günler için TEKRAR ÜRETME. Sonraki: 2027-01-05 Salı Short "Ya Ay Bir Gecede Kaybolsaydı?".
 
-FORMAT (kullanıcı kararı 2026-12-30): haftada 5 Short (salı, çarşamba, perşembe, cuma, cumartesi) + 1 uzun (pazar), 16:00; pazartesi yayın yok. STİL (kullanıcı kararı 2026-12-29): TEK görünüm canva-motor/ (OKU.md): görüntüler Canva çizgi film, ses ElevenLabs "Jason", altyazılı; açıklamalı giriş ve bağlanan son. tahsin-motor/ ve eski stiller kullanılmaz.
+FORMAT (kullanıcı kararı 2026-12-30): haftada 5 Short (salı, çarşamba, perşembe, cuma, cumartesi) + 1 uzun (pazar), 16:00; pazartesi yayın yok. SHORT SÜRESİ (kullanıcı kararı 2027-01-02): en fazla 40 sn; uzun videolar aynen devam. STİL (kullanıcı kararı 2026-12-29): TEK görünüm canva-motor/ (OKU.md): görüntüler Canva çizgi film, ses ElevenLabs "Jason", altyazılı; açıklamalı giriş ve bağlanan son. tahsin-motor/ ve eski stiller kullanılmaz.
 
 PLAN (Ocak 2027)
 | Tarih | Tür | Konu |
